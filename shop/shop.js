@@ -1,6 +1,6 @@
 // PIXORUN Shop storefront. Set these values to the PIXORUN Supabase project URL and publishable/anon key.
-const SUPABASE_URL = "https://YOUR_PROJECT_REF.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "YOUR_SUPABASE_PUBLISHABLE_KEY";
+const SUPABASE_URL = "https://ljqggnqvtnomzrxpapfo.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_2UKZf6rx3rgg04ha0hwBqA_bBOoM5_D";
 const CART_KEY = "pixorun_shop_cart_v1";
 const money = value => new Intl.NumberFormat("en-BD",{style:"currency",currency:"BDT",maximumFractionDigits:2}).format(Number(value||0));
 const $ = selector => document.querySelector(selector);
