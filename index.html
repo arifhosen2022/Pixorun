@@ -23,47 +23,80 @@
 <section class="section" id="shop"><div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>Arifa Shop-এর নির্বাচিত কালেকশন</p></div></div><div class="toolbar"><div class="filters" id="filters"></div><select id="sort"><option value="featured">সাজানো: জনপ্রিয়</option><option value="low">দাম: কম থেকে বেশি</option><option value="high">দাম: বেশি থেকে কম</option><option value="name">নাম অনুযায়ী</option></select></div><div class="products" id="products"></div></section>
 <section class="benefits"><div class="benefit"><span>🚚</span><div><b>সহজ ডেলিভারি</b><small>সারা বাংলাদেশে</small></div></div><div class="benefit"><span>🔒</span><div><b>নিরাপদ অর্ডার</b><small>আপনার তথ্যের যত্ন</small></div></div><div class="benefit"><span>💬</span><div><b>কাস্টমার সাপোর্ট</b><small>প্রয়োজনে যোগাযোগ</small></div></div><div class="benefit"><span>💳</span><div><b>সহজ পেমেন্ট</b><small>ক্যাশ অন ডেলিভারি</small></div></div></section>
 </main>
-<footer><div class="container"><div class="footgrid"><div><h3>ARIFA SHOP.</h3><p>ফ্যাশন, লাইফস্টাইল ও দৈনন্দিন প্রয়োজনের পণ্য কেনাকাটার একটি সহজ অনলাইন ঠিকানা। আমাদের কালেকশন নিয়মিত আপডেট হবে।</p></div><div><h3>কুইক লিংক</h3><a href="#shop">সব পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#" onclick="openCart();return false">আমার কার্ট</a></div><div><h3>যোগাযোগ</h3><p>অর্ডার ও পণ্যের তথ্যের জন্য দোকানের নির্ধারিত যোগাযোগ নম্বর এখানে যোগ করুন।</p><a class="admin-link" href="#" id="adminOpen">স্টোর সেটিংস</a></div></div><div class="copyright">© <span id="year"></span> Arifa Shop. সর্বস্বত্ব সংরক্ষিত।</div></div></footer>
+<footer><div class="container"><div class="footgrid"><div><h3>ARIFA SHOP.</h3><p>ফ্যাশন, লাইফস্টাইল ও দৈনন্দিন প্রয়োজনের পণ্য কেনাকাটার একটি সহজ অনলাইন ঠিকানা। আমাদের কালেকশন নিয়মিত আপডেট হবে।</p></div><div><h3>কুইক লিংক</h3><a href="#shop">সব পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#" onclick="openCart();return false">আমার কার্ট</a></div><div><h3>যোগাযোগ</h3><p>অর্ডার ও পণ্যের তথ্যের জন্য অর্ডার বা পণ্যের তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন।</p><a class="admin-link" href="/admin.html">অ্যাডমিন লগইন</a></div></div><div class="copyright">© <span id="year"></span> Arifa Shop. সর্বস্বত্ব সংরক্ষিত।</div></div></footer>
 <div class="overlay" id="cartOverlay"><aside class="drawer"><div class="drawerhead"><h2>আপনার কার্ট</h2><button class="close" id="cartClose">×</button></div><div id="cartItems"></div><div class="total"><span>সর্বমোট</span><span id="cartTotal">৳০</span></div><button class="checkout" id="checkoutBtn">অর্ডার সম্পন্ন করুন</button><p class="note">অর্ডার নিশ্চিত করার আগে আপনার পণ্যের পরিমাণ ও তথ্য যাচাই করুন।</p></aside></div>
-<div class="modal" id="checkoutModal"><div class="modalbox"><div class="drawerhead"><h2>অর্ডারের তথ্য</h2><button class="close" data-close="checkoutModal">×</button></div><form id="orderForm"><div class="formgrid"><div class="field full"><label>আপনার নাম *</label><input name="name" required placeholder="সম্পূর্ণ নাম"></div><div class="field"><label>মোবাইল নম্বর *</label><input name="phone" required inputmode="tel" placeholder="01XXXXXXXXX"></div><div class="field"><label>জেলা *</label><input name="district" required placeholder="আপনার জেলা"></div><div class="field full"><label>সম্পূর্ণ ঠিকানা *</label><textarea name="address" required placeholder="গ্রাম/এলাকা, উপজেলা, জেলা"></textarea></div><div class="field full"><label>পেমেন্ট পদ্ধতি</label><select name="payment"><option>ক্যাশ অন ডেলিভারি</option><option>বিকাশ (ম্যানুয়াল কনফার্মেশন প্রয়োজন)</option><option>নগদ (ম্যানুয়াল কনফার্মেশন প্রয়োজন)</option></select></div><div class="field full"><label>অতিরিক্ত নির্দেশনা (ঐচ্ছিক)</label><textarea name="notes" placeholder="কোনো বিশেষ নির্দেশনা থাকলে লিখুন"></textarea></div></div><p class="note">এটি একটি প্রাথমিক স্টোরফ্রন্ট। অর্ডার সরাসরি সার্ভারে জমা/পেমেন্ট প্রসেস করতে Supabase বা অর্ডার ম্যানেজমেন্ট সংযোগ এবং দোকানের যোগাযোগ তথ্য সেট করতে হবে।</p><button class="checkout" type="submit">অর্ডার রিকোয়েস্ট তৈরি করুন</button></form><div id="orderResult"></div></div></div>
-<div class="modal" id="adminModal"><div class="modalbox"><div class="drawerhead"><h2>স্টোর সেটিংস</h2><button class="close" data-close="adminModal">×</button></div><p>দোকানের WhatsApp নম্বর ও যোগাযোগের তথ্য যুক্ত করতে পরবর্তী ধাপে সেটআপ প্রয়োজন। বর্তমানে ডেমো স্টোরফ্রন্টে কোনো গোপন অ্যাডমিন লগইন বা সার্ভার সংযোগ সক্রিয় নেই।</p><button class="checkout" data-close="adminModal">ঠিক আছে</button></div></div>
+<div class="modal" id="checkoutModal"><div class="modalbox"><div class="drawerhead"><h2>অর্ডারের তথ্য</h2><button class="close" data-close="checkoutModal">×</button></div><form id="orderForm"><div class="formgrid"><div class="field full"><label>আপনার নাম *</label><input name="name" required placeholder="সম্পূর্ণ নাম"></div><div class="field"><label>মোবাইল নম্বর *</label><input name="phone" required inputmode="tel" placeholder="01XXXXXXXXX"></div><div class="field"><label>জেলা *</label><input name="district" required placeholder="আপনার জেলা"></div><div class="field full"><label>সম্পূর্ণ ঠিকানা *</label><textarea name="address" required placeholder="গ্রাম/এলাকা, উপজেলা, জেলা"></textarea></div><div class="field full"><label>পেমেন্ট পদ্ধতি</label><select name="payment"><option>ক্যাশ অন ডেলিভারি</option></select></div><div class="field full"><label>অতিরিক্ত নির্দেশনা (ঐচ্ছিক)</label><textarea name="notes" placeholder="কোনো বিশেষ নির্দেশনা থাকলে লিখুন"></textarea></div></div><p class="note">অর্ডারটি নিরাপদভাবে Arifa Shop-এর অর্ডার ডেটাবেসে জমা হবে। বর্তমানে ক্যাশ অন ডেলিভারি চালু আছে।</p><button class="checkout" type="submit">অর্ডার রিকোয়েস্ট তৈরি করুন</button></form><div id="orderResult"></div></div></div>
+<div class="modal" id="adminModal"><div class="modalbox"><div class="drawerhead"><h2>স্টোর সেটিংস</h2><button class="close" data-close="adminModal">×</button></div><p>পণ্য যোগ, অর্ডার দেখা ও দোকানের সেটিংস পরিবর্তনের জন্য <a href="/admin.html">অ্যাডমিন প্যানেল</a> ব্যবহার করুন।</p><button class="checkout" data-close="adminModal">ঠিক আছে</button></div></div>
 <div class="toast" id="toast"></div>
-<script>
-const cats=[['সব পণ্য','✨'],['ফ্যাশন','👗'],['বেবি আইটেম','🍼'],['ইলেকট্রনিকস','🎧'],['কসমেটিকস','💄'],['জুতা ও ব্যাগ','👟'],['হোম ও লিভিং','🏡'],['খেলনা','🧸'],['খাবার ও গ্রোসারি','🥫'],['স্বাস্থ্য ও যত্ন','🧴'],['গয়না ও অ্যাক্সেসরিজ','💍'],['স্টেশনারি','📚']];
-const products=[
-{id:1,name:'প্রিমিয়াম কটন টি-শার্ট',cat:'ফ্যাশন',price:550,old:700,emoji:'👕',tag:'বেস্ট সেলার'},
-{id:2,name:'লেডিস কুর্তি',cat:'ফ্যাশন',price:890,old:1100,emoji:'👗',tag:'নতুন'},
-{id:3,name:'বেবি কটন ড্রেস সেট',cat:'বেবি আইটেম',price:650,old:790,emoji:'🧸',tag:'জনপ্রিয়'},
-{id:4,name:'নবজাতকের বেবি কেয়ার কিট',cat:'বেবি আইটেম',price:480,old:550,emoji:'🍼',tag:'নতুন'},
-{id:5,name:'ওয়্যারলেস ব্লুটুথ ইয়ারবাড',cat:'ইলেকট্রনিকস',price:1250,old:1500,emoji:'🎧',tag:'অফার'},
-{id:6,name:'স্মার্ট ওয়াচ',cat:'ইলেকট্রনিকস',price:1750,old:2100,emoji:'⌚',tag:'জনপ্রিয়'},
-{id:7,name:'স্কিন কেয়ার ফেসওয়াশ',cat:'কসমেটিকস',price:320,old:390,emoji:'🧴',tag:'বেস্ট সেলার'},
-{id:8,name:'লিপস্টিক কালেকশন',cat:'কসমেটিকস',price:450,old:550,emoji:'💄',tag:'নতুন'},
-{id:9,name:'ক্যাজুয়াল স্নিকার্স',cat:'জুতা ও ব্যাগ',price:1450,old:1700,emoji:'👟',tag:'অফার'},
-{id:10,name:'স্টাইলিশ হ্যান্ডব্যাগ',cat:'জুতা ও ব্যাগ',price:990,old:1200,emoji:'👜',tag:'জনপ্রিয়'},
-{id:11,name:'ডেকোরেটিভ টেবিল ল্যাম্প',cat:'হোম ও লিভিং',price:780,old:950,emoji:'💡',tag:'নতুন'},
-{id:12,name:'কিচেন স্টোরেজ সেট',cat:'হোম ও লিভিং',price:620,old:750,emoji:'🍽️',tag:'অফার'},
-{id:13,name:'সফট টয় টেডি বিয়ার',cat:'খেলনা',price:520,old:650,emoji:'🧸',tag:'জনপ্রিয়'},
-{id:14,name:'শিশুদের ব্লক সেট',cat:'খেলনা',price:430,old:500,emoji:'🧩',tag:'নতুন'},
-{id:15,name:'প্রিমিয়াম ড্রাই ফুড প্যাক',cat:'খাবার ও গ্রোসারি',price:390,old:450,emoji:'🥜',tag:'জনপ্রিয়'},
-{id:16,name:'অর্গানাইজার ও কেয়ার কিট',cat:'স্বাস্থ্য ও যত্ন',price:350,old:420,emoji:'🧼',tag:'নতুন'},
-{id:17,name:'ফ্যাশন জুয়েলারি সেট',cat:'গয়না ও অ্যাক্সেসরিজ',price:690,old:850,emoji:'💍',tag:'অফার'},
-{id:18,name:'নোটবুক ও স্টেশনারি সেট',cat:'স্টেশনারি',price:280,old:350,emoji:'📒',tag:'জনপ্রিয়'}
-];
-let active='সব পণ্য',cart=JSON.parse(localStorage.getItem('arifa-cart')||'[]');
-const money=n=>'৳'+Number(n).toLocaleString('bn-BD');
-function toast(s){const t=document.getElementById('toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}
-function renderCats(){document.getElementById('categories').innerHTML=cats.slice(1).map(c=>'<button class="cat" data-cat="'+c[0]+'"><span class="emoji">'+c[1]+'</span><strong>'+c[0]+'</strong></button>').join('');document.getElementById('filters').innerHTML=cats.slice(0,7).map(c=>'<button class="filter '+(c[0]===active?'active':'')+'" data-cat="'+c[0]+'">'+c[0]+'</button>').join('')}
-function renderProducts(){let q=document.getElementById('search').value.trim().toLowerCase(),list=products.filter(p=>(active==='সব পণ্য'||p.cat===active)&&(!q||(p.name+' '+p.cat).toLowerCase().includes(q)));let sort=document.getElementById('sort').value;if(sort==='low')list.sort((a,b)=>a.price-b.price);if(sort==='high')list.sort((a,b)=>b.price-a.price);if(sort==='name')list.sort((a,b)=>a.name.localeCompare(b.name));document.getElementById('products').innerHTML=list.length?list.map(p=>'<article class="product"><div class="pimg"><span class="tag">'+p.tag+'</span><span class="pemoji">'+p.emoji+'</span></div><div class="pbody"><small>'+p.cat+'</small><h3>'+p.name+'</h3><span class="price">'+money(p.price)+'</span><span class="old">'+money(p.old)+'</span><div class="pfoot"><small>★ ৪.৮</small><button class="add" data-add="'+p.id+'">কার্টে যোগ +</button></div></div></article>').join(''):'<div class="empty">এই নামে কোনো পণ্য পাওয়া যায়নি।</div>'}
-function saveCart(){localStorage.setItem('arifa-cart',JSON.stringify(cart));renderCart()}
-function add(id){let item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});saveCart();toast('কার্টে যোগ হয়েছে')}
-function renderCart(){document.getElementById('cartCount').textContent=cart.reduce((a,x)=>a+x.qty,0);document.getElementById('cartItems').innerHTML=cart.length?cart.map(x=>{let p=products.find(y=>y.id===x.id);return '<div class="cartline"><div class="cartthumb">'+p.emoji+'</div><div><b>'+p.name+'</b><div class="qty"><button data-qty="'+p.id+'" data-delta="-1">−</button>'+x.qty+'<button data-qty="'+p.id+'" data-delta="1">+</button></div></div><b>'+money(p.price*x.qty)+'</b></div>'}).join(''):'<div class="empty">আপনার কার্ট এখনো খালি।</div>';document.getElementById('cartTotal').textContent=money(cart.reduce((a,x)=>a+products.find(p=>p.id===x.id).price*x.qty,0));document.getElementById('checkoutBtn').disabled=!cart.length}
-function openCart(){document.getElementById('cartOverlay').classList.add('open')}
-document.getElementById('cartOpen').onclick=openCart;document.getElementById('cartClose').onclick=()=>document.getElementById('cartOverlay').classList.remove('open');
-document.addEventListener('click',e=>{let c=e.target.closest('[data-cat]');if(c){active=c.dataset.cat;renderCats();renderProducts();document.getElementById('shop').scrollIntoView({behavior:'smooth'})}let a=e.target.closest('[data-add]');if(a)add(Number(a.dataset.add));let q=e.target.closest('[data-qty]');if(q){let item=cart.find(x=>x.id===Number(q.dataset.qty));item.qty+=Number(q.dataset.delta);if(item.qty<1)cart=cart.filter(x=>x!==item);saveCart()}let cl=e.target.closest('[data-close]');if(cl)document.getElementById(cl.dataset.close).classList.remove('open')});
-document.getElementById('search').addEventListener('input',renderProducts);document.getElementById('searchBtn').onclick=renderProducts;document.getElementById('sort').onchange=renderProducts;
-document.getElementById('checkoutBtn').onclick=()=>{if(!cart.length)return;document.getElementById('cartOverlay').classList.remove('open');document.getElementById('checkoutModal').classList.add('open')};
-document.getElementById('orderForm').onsubmit=e=>{e.preventDefault();let f=new FormData(e.target),items=cart.map(x=>{let p=products.find(y=>y.id===x.id);return p.name+' × '+x.qty+' = '+money(p.price*x.qty)}).join('\n');let total=cart.reduce((a,x)=>a+products.find(p=>p.id===x.id).price*x.qty,0);let summary='অর্ডার রিকোয়েস্ট\nনাম: '+f.get('name')+'\nমোবাইল: '+f.get('phone')+'\nঠিকানা: '+f.get('address')+', '+f.get('district')+'\nপেমেন্ট: '+f.get('payment')+'\n\n'+items+'\nসর্বমোট: '+money(total)+'\nনোট: '+f.get('notes');document.getElementById('orderResult').innerHTML='<p><b>আপনার অর্ডারের তথ্য প্রস্তুত হয়েছে।</b></p><p class="note">নিচের বাটনে চাপ দিয়ে অর্ডারের বিবরণ কপি করুন। দোকানের WhatsApp নম্বর যুক্ত হলে সরাসরি পাঠানোর সুবিধা চালু করা যাবে।</p><button class="checkout" type="button" id="copyOrder">অর্ডারের তথ্য কপি করুন</button>';document.getElementById('copyOrder').onclick=()=>{navigator.clipboard?.writeText(summary).then(()=>toast('অর্ডারের তথ্য কপি হয়েছে')).catch(()=>toast('কপি করা যায়নি'))};cart=[];saveCart();e.target.reset()};
-document.getElementById('adminOpen').onclick=e=>{e.preventDefault();document.getElementById('adminModal').classList.add('open')};
-document.getElementById('year').textContent=new Date().getFullYear();renderCats();renderProducts();renderCart();
+<script type="module">
+import { createClient } from "https://esm.sh/@supabase/supabase-js@2.120.0";
+const SUPABASE_URL="https://ljqggnqvtnomzrxpapfo.supabase.co";
+const SUPABASE_KEY="sb_publishable_2UKZf6rx3rgg04ha0hwBqA_bBOoM5_D";
+const supabase=createClient(SUPABASE_URL,SUPABASE_KEY);
+const categoryEmoji={"ফ্যাশন":"👗","বেবি আইটেম":"🍼","ইলেকট্রনিকস":"🎧","কসমেটিকস":"💄","জুতা ও ব্যাগ":"👟","হোম ও লিভিং":"🏡","খেলনা":"🧸","খাবার ও গ্রোসারি":"🥫","স্বাস্থ্য ও যত্ন":"🧴","গয়না ও অ্যাক্সেসরিজ":"💍","স্টেশনারি":"📚"};
+let categories=[],products=[],active="সব পণ্য",cart=JSON.parse(localStorage.getItem("arifa-cart")||"[]"),storeSettings={shipping_fee:0,free_shipping_minimum:null,support_phone:null,whatsapp_number:null};
+const money=n=>"৳"+Number(n||0).toLocaleString("bn-BD");
+function toast(s){const t=document.getElementById("toast");t.textContent=s;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2200)}
+function esc(s=""){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function imageFor(p){return (p.shop_product_images||[]).sort((a,b)=>a.sort_order-b.sort_order)[0]?.image_url||""}
+async function loadStore(){
+ const [cr,pr,sr]=await Promise.all([
+  supabase.from("shop_categories").select("id,name,slug,sort_order").eq("is_active",true).order("sort_order"),
+  supabase.from("shop_products").select("id,name,slug,price,compare_at_price,short_description,description,is_featured,shop_categories(name,slug),shop_product_images(image_url,sort_order)").eq("status","active").order("is_featured",{ascending:false}).order("created_at",{ascending:false}),
+  supabase.from("shop_store_settings").select("shipping_fee,free_shipping_minimum,support_phone,whatsapp_number").eq("id",true).maybeSingle()
+ ]);
+ if(cr.error||pr.error){document.getElementById("products").innerHTML='<div class="empty">পণ্য লোড করা যাচ্ছে না। কিছুক্ষণ পরে আবার চেষ্টা করুন।</div>';return}
+ categories=cr.data||[];products=pr.data||[];storeSettings={...storeSettings,...(sr.data||{})};
+ renderCats();renderProducts();renderCart();
+ const contact=storeSettings.support_phone?'<a href="tel:'+esc(storeSettings.support_phone)+'">'+esc(storeSettings.support_phone)+'</a>':"";
+ if(contact){const box=document.querySelector(".footgrid>div:nth-child(3) p");if(box)box.innerHTML="কাস্টমার সাপোর্ট: "+contact}
+}
+function renderCats(){
+ const all=[{name:"সব পণ্য"} ,...categories];
+ document.getElementById("categories").innerHTML=categories.map(c=>'<button class="cat '+(active===c.name?'active':'')+'" data-cat="'+esc(c.name)+'"><span class="emoji">'+(categoryEmoji[c.name]||"🛍️")+'</span><strong>'+esc(c.name)+'</strong></button>').join("");
+ document.getElementById("filters").innerHTML=all.slice(0,7).map(c=>'<button class="filter '+(c.name===active?'active':'')+'" data-cat="'+esc(c.name)+'">'+esc(c.name)+'</button>').join("");
+}
+function renderProducts(){
+ const q=document.getElementById("search").value.trim().toLowerCase();
+ let list=products.filter(p=>(active==="সব পণ্য"||(p.shop_categories?.name===active))&&(!q||(p.name+" "+(p.shop_categories?.name||"")+" "+(p.short_description||"")).toLowerCase().includes(q)));
+ const sort=document.getElementById("sort").value;
+ if(sort==="low")list.sort((a,b)=>Number(a.price)-Number(b.price));
+ if(sort==="high")list.sort((a,b)=>Number(b.price)-Number(a.price));
+ if(sort==="name")list.sort((a,b)=>a.name.localeCompare(b.name,"bn"));
+ document.getElementById("products").innerHTML=list.length?list.map(p=>{const img=imageFor(p);return '<article class="product"><div class="pimg">'+(p.is_featured?'<span class="tag">বিশেষ</span>':"")+(img?'<img src="'+esc(img)+'" alt="'+esc(p.name)+'" style="width:100%;height:100%;object-fit:cover">':'<span class="pemoji">'+(categoryEmoji[p.shop_categories?.name]||"🛍️")+'</span>')+'</div><div class="pbody"><small>'+esc(p.shop_categories?.name||"পণ্য")+'</small><h3>'+esc(p.name)+'</h3><span class="price">'+money(p.price)+'</span>'+(p.compare_at_price?'<span class="old">'+money(p.compare_at_price)+'</span>':"")+'<div class="pfoot"><small>Arifa Shop</small><button class="add" data-add="'+p.id+'">কার্টে যোগ +</button></div></div></article>'}).join(""):'<div class="empty">এখনো কোনো পণ্য যোগ করা হয়নি। নতুন পণ্য শিগগিরই আসছে।</div>';
+}
+function saveCart(){localStorage.setItem("arifa-cart",JSON.stringify(cart));renderCart()}
+function add(id){const p=products.find(x=>x.id===id);if(!p)return;let item=cart.find(x=>x.id===id);if(item)item.qty++;else cart.push({id,qty:1});saveCart();toast("কার্টে যোগ হয়েছে")}
+function cartSubtotal(){return cart.reduce((sum,x)=>sum+Number(products.find(p=>p.id===x.id)?.price||0)*x.qty,0)}
+function shippingFee(){const sub=cartSubtotal();return storeSettings.free_shipping_minimum&&sub>=Number(storeSettings.free_shipping_minimum)?0:Number(storeSettings.shipping_fee||0)}
+function renderCart(){
+ cart=cart.filter(x=>products.some(p=>p.id===x.id));
+ document.getElementById("cartCount").textContent=cart.reduce((a,x)=>a+x.qty,0);
+ document.getElementById("cartItems").innerHTML=cart.length?cart.map(x=>{const p=products.find(y=>y.id===x.id);return '<div class="cartline"><div class="cartthumb">'+(imageFor(p)?'<img src="'+esc(imageFor(p))+'" style="width:100%;height:100%;object-fit:cover;border-radius:8px">':(categoryEmoji[p.shop_categories?.name]||"🛍️"))+'</div><div><b>'+esc(p.name)+'</b><div class="qty"><button data-qty="'+p.id+'" data-delta="-1">−</button>'+x.qty+'<button data-qty="'+p.id+'" data-delta="1">+</button></div></div><b>'+money(Number(p.price)*x.qty)+'</b></div>'}).join(""):'<div class="empty">আপনার কার্ট এখনো খালি।</div>';
+ const fee=shippingFee();document.getElementById("cartTotal").textContent=money(cartSubtotal()+fee);
+ document.getElementById("checkoutBtn").disabled=!cart.length;
+}
+function openCart(){document.getElementById("cartOverlay").classList.add("open")}
+document.getElementById("cartOpen").onclick=openCart;document.getElementById("cartClose").onclick=()=>document.getElementById("cartOverlay").classList.remove("open");
+document.addEventListener("click",e=>{
+ const c=e.target.closest("[data-cat]");if(c){active=c.dataset.cat;renderCats();renderProducts();document.getElementById("shop").scrollIntoView({behavior:"smooth"})}
+ const a=e.target.closest("[data-add]");if(a)add(a.dataset.add);
+ const q=e.target.closest("[data-qty]");if(q){const item=cart.find(x=>x.id===q.dataset.qty);if(item){item.qty+=Number(q.dataset.delta);if(item.qty<1)cart=cart.filter(x=>x!==item);saveCart()}}
+ const cl=e.target.closest("[data-close]");if(cl)document.getElementById(cl.dataset.close).classList.remove("open");
+});
+document.getElementById("search").addEventListener("input",renderProducts);document.getElementById("searchBtn").onclick=renderProducts;document.getElementById("sort").onchange=renderProducts;
+document.getElementById("checkoutBtn").onclick=()=>{if(!cart.length)return;document.getElementById("cartOverlay").classList.remove("open");document.getElementById("checkoutModal").classList.add("open")};
+document.getElementById("orderForm").onsubmit=async e=>{
+ e.preventDefault();const btn=e.target.querySelector('button[type="submit"]');btn.disabled=true;btn.textContent="অর্ডার জমা হচ্ছে...";
+ const f=new FormData(e.target),payload={customer:{name:f.get("name"),phone:f.get("phone"),city:f.get("district"),area:f.get("area"),address:f.get("address"),note:f.get("notes"),payment_method:"cod"},items:cart.map(x=>({product_id:x.id,quantity:x.qty}))};
+ try{
+  const res=await fetch(SUPABASE_URL+"/functions/v1/arifa-place-order",{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_KEY},body:JSON.stringify(payload)});
+  const result=await res.json();if(!res.ok||!result.success)throw new Error(result.error||"অর্ডার জমা হয়নি");
+  document.getElementById("orderResult").innerHTML='<div style="padding:18px;background:#edf7ee;border-radius:9px;margin-top:15px"><h3 style="color:#246b50">অর্ডার সফল হয়েছে!</h3><p>অর্ডার নম্বর: <b>'+esc(result.order.order_number)+'</b></p><p>সর্বমোট: <b>'+money(result.order.total)+'</b></p><p>পেমেন্ট: ক্যাশ অন ডেলিভারি</p></div>';
+  cart=[];saveCart();e.target.reset();toast("অর্ডার সফলভাবে জমা হয়েছে");
+ }catch(err){toast(err.message||"অর্ডার জমা হয়নি")}
+ finally{btn.disabled=false;btn.textContent="অর্ডার জমা দিন"}
+};
+document.getElementById("year").textContent=new Date().getFullYear();
+loadStore();
 </script></body></html>
