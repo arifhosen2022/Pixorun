@@ -40,7 +40,7 @@ let [c,p,st,inv]=await Promise.all([db.from("shop_categories").select("id,name,s
 if(p.error){$("products").innerHTML='<div class="empty">পণ্য লোড হয়নি: '+esc(p.error.message)+'</div>';return}
 categories=c.data||[];products=p.data||[];const inventory=inv.data||[];products.forEach(x=>x.shop_inventory=inventory.filter(i=>i.product_id===x.id));settings={...settings,...(st.data||{})};
 $("categoryFilter").innerHTML='<option value="">সব ক্যাটাগরি</option>'+categories.map(c=>'<option value="'+c.id+'">'+esc(c.name)+'</option>').join("");
-let brands=[...new Set(products.map(p=>p.brand).filter(Boolean))].sort();$("brandFilter").innerHTML='<option value="">সব ব্র্যান্ড</option>'+brands.map(b=>'<option>'+esc(b)+'</option>').join("");
+let brands=[...new Set(products.map(p=>p.brand).filter(Boolean))].sort();$("brandFilter").closest(".filter-group").style.display=brands.length?"block":"none";$("brandFilter").innerHTML='<option value="">সব ব্র্যান্ড</option>'+brands.map(b=>'<option>'+esc(b)+'</option>').join("");
 let catParam=params.get("category");if(catParam){let c=categories.find(c=>c.slug===catParam||c.id===catParam);if(c)$("categoryFilter").value=c.id}
 let q=params.get("q");if(q){$("filterSearch").value=q;$("globalSearch").value=q}
 if(collection==="new")products.sort((a,b)=>new Date(b.created_at)-new Date(a.created_at));
