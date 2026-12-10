@@ -43,7 +43,7 @@ function imageFor(p){return (p.shop_product_images||[]).sort((a,b)=>a.sort_order
 async function loadStore(){
  const [cr,pr,sr]=await Promise.all([
   supabase.from("shop_categories").select("id,name,slug,sort_order").eq("is_active",true).order("sort_order"),
-  supabase.from("shop_products").select("id,name,slug,price,compare_at_price,short_description,description,is_featured,shop_categories(name,slug),undefined",shop_product_variants(id,name,options,price_override,stock_quantity,is_active)).eq("status","active").order("is_featured",{ascending:false}).order("created_at",{ascending:false}),
+  supabase.from("shop_products").select("id,name,slug,price,compare_at_price,short_description,description,is_featured,shop_categories(name,slug),shop_product_images(image_url,sort_order),shop_product_variants(id,name,options,price_override,stock_quantity,is_active)").eq("status","active").order("is_featured",{ascending:false}).order("created_at",{ascending:false}),
   supabase.from("shop_store_settings").select("shipping_fee,free_shipping_minimum,support_phone,whatsapp_number").eq("id",true).maybeSingle()
  ]);
  if(cr.error||pr.error){document.getElementById("products").innerHTML='<div class="empty">পণ্য লোড করা যাচ্ছে না। কিছুক্ষণ পরে আবার চেষ্টা করুন।</div>';return}
