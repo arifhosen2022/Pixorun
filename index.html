@@ -87,6 +87,52 @@ footer{background:#153b2a;color:#fff;padding:38px 0 18px}.footgrid h3{font:800 2
 @media(max-width:1050px){.home-layout{grid-template-columns:210px minmax(0,1fr)}.promo-stack{display:none}.category-grid{grid-template-columns:repeat(6,1fr)}}
 @media(max-width:760px){.container{width:calc(100% - 22px)}.headrow{height:auto;min-height:65px;gap:9px;padding:10px 0}.brand{font-size:23px}.search{order:3;flex-basis:100%}.head-actions{margin-left:auto}.iconbtn{padding:8px 10px;font-size:11px}.mainnav .container{gap:19px;min-height:39px}.mainnav a{font-size:12px}.home-layout{display:flex;flex-direction:column;gap:10px;padding-top:12px}.sidecats{order:2}.sidecats h3{padding:9px 12px;font-size:14px}.sidecats-list{display:grid;grid-template-columns:repeat(2,1fr);padding:0}.sidecat{padding:9px 10px;font-size:12px}.hero{order:1}.hero-box{min-height:300px;padding:28px 22px}.hero h1{font-size:35px}.hero p{font-size:14px;max-width:280px}.primary{padding:11px 16px}.category-grid{grid-template-columns:repeat(4,1fr);gap:7px}.cat{padding:10px 3px}.cat .emoji{font-size:22px}.cat strong{font-size:10px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.pimg{aspect-ratio:1/1}.pbody{padding:9px}.pbody h3{font-size:13px;min-height:36px}.price{font-size:15px}.add{font-size:10px;padding:7px 8px}.benefits{grid-template-columns:repeat(2,1fr);gap:7px}.benefit{padding:10px}.benefit b{font-size:11px}.benefit small{font-size:10px}.section{padding:17px 0}.section-head h2{font-size:20px}.footgrid{grid-template-columns:1fr;gap:18px}}
 
+
+/* Final storefront refinement */
+:root{--green:#17633f;--lime:#f6c84b;--ink:#202b25;--paper:#f4f6f4;--line:#e3e8e4;--muted:#66736b}
+body{background:#f5f7f5}
+.header{position:sticky;top:0;z-index:30}
+.mainnav{position:sticky;top:82px;z-index:29}
+.mainnav .container{gap:30px}
+.mainnav a{padding:13px 0;display:inline-block}
+.mainnav a:hover{color:#17633f}
+.home-layout{grid-template-columns:238px minmax(0,1fr) 218px;gap:14px;padding-top:16px}
+.sidecats{box-shadow:0 2px 10px #152d1b08}
+.sidecats h3{font-size:15px}
+.sidecat{padding:9px 13px}
+.hero-box{min-height:385px;background-image:linear-gradient(90deg,#0e432d 0%,#17633f 58%,#57936b 100%)}
+.hero-box:before{width:420px;height:420px;right:-80px;top:-10px}
+.hero-copy{max-width:530px}
+.hero h1{font-size:clamp(34px,3.6vw,49px)}
+.promo-tile{box-shadow:0 2px 10px #152d1b08}
+.section{padding:27px 0}
+.section-head{margin-bottom:17px}
+.section-head h2{font-size:24px}
+.section-head>a{color:#17633f;text-decoration:none;font-weight:700;font-size:13px}
+.product-count{font-size:12px;color:#6c786f}
+.products{gap:15px}
+.product{box-shadow:0 1px 5px #152d1b08}
+.product:hover{box-shadow:0 8px 24px #172d1d15}
+.pimg{aspect-ratio:1/1;background:#f1f4f1}
+.pbody h3{font-size:14px}
+.tag{font-weight:800}
+#deals .section-head h2{color:#b65b25}
+#featured,#newArrivals{border-top:1px solid #e6ebe7}
+#shop{border-top:1px solid #e6ebe7}
+#shop .toolbar{background:#fff;border:1px solid #e1e7e2;border-radius:5px;padding:10px 12px}
+.benefit{box-shadow:0 1px 5px #152d1b08}
+@media(max-width:1050px){.home-layout{grid-template-columns:205px minmax(0,1fr)}}
+@media(max-width:760px){
+ .header{position:relative}.mainnav{position:relative;top:auto}
+ .mainnav .container{gap:20px}
+ .home-layout{display:flex;flex-direction:column}
+ .sidecats{order:2}.hero{order:1}
+ .hero-box{min-height:310px}
+ .promo-stack{display:none}
+ .sidecats-list{grid-template-columns:repeat(2,minmax(0,1fr));max-height:260px;overflow:auto}
+ .section{padding:21px 0}
+ .products{gap:10px}
+}
 </style>
 </head>
 <body>
@@ -96,17 +142,18 @@ footer{background:#153b2a;color:#fff;padding:38px 0 18px}.footgrid h3{font:800 2
 <div class="search"><input id="search" type="search" placeholder="আপনি কী খুঁজছেন?"><button id="searchBtn" aria-label="Search">⌕</button></div>
 <div class="head-actions"><button class="iconbtn" id="cartOpen">🛒 কার্ট <span class="cart-count" id="cartCount">0</span></button></div>
 </div></header>
-<nav class="mainnav"><div class="container"><a href="#">হোম</a><a href="#shop">সব পণ্য</a><a href="#deals">হট ডিল</a><a href="#featured">জনপ্রিয় পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#contact">যোগাযোগ</a></div></nav>
+<nav class="mainnav"><div class="container"><a href="#">হোম</a><a href="#shop">সব পণ্য</a><a href="#deals">হট ডিল</a><a href="#featured">জনপ্রিয় পণ্য</a><a href="#newArrivals">নতুন পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#contact">যোগাযোগ</a></div></nav>
 <main class="container">
 <section class="home-layout">
 <aside class="sidecats"><h3>☰ সব ক্যাটাগরি</h3><div class="sidecats-list" id="sideCategories"></div></aside>
 <div class="hero"><div class="hero-box"><div class="hero-copy"><div class="eyebrow">ARIFA SHOP · ONLINE COLLECTION</div><h1>আপনার পছন্দের<br>সবকিছু এক জায়গায়</h1><p>দৈনন্দিন প্রয়োজন থেকে বিশেষ উপহার—পছন্দের পণ্য খুঁজে নিন সহজেই। অর্ডার করুন ঘরে বসেই।</p><button class="primary" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">এখনই কেনাকাটা করুন →</button></div></div></div>
 <div class="promo-stack"><div class="promo-tile dark"><small>SMART SHOPPING</small><b>পছন্দের পণ্য<br>এক ক্লিকেই</b><a href="#shop">সব পণ্য দেখুন →</a></div><div class="promo-tile green"><small>ARIFA SHOP</small><b>সহজ অর্ডার<br>ঘরে বসে কেনাকাটা</b><a href="#categories">ক্যাটাগরি দেখুন →</a></div></div>
 </section>
-<section class="section" id="categories"><div class="section-head"><div><h2>ক্যাটাগরি অনুযায়ী কেনাকাটা</h2><p>আপনার প্রয়োজনীয় বিভাগটি বেছে নিন</p></div></div><div class="category-grid" id="categories"></div></section>
+<section class="section" id="categories"><div class="section-head"><div><h2>ক্যাটাগরি অনুযায়ী কেনাকাটা</h2><p>আপনার প্রয়োজনীয় বিভাগটি বেছে নিন</p></div></div><div class="category-grid" id="categoryGrid"></div></section>
 <section class="section" id="deals" style="display:none"><div class="section-head"><div><h2>🔥 আজকের সেরা ডিল</h2><p>ডিসকাউন্টে পাওয়া যাচ্ছে</p></div><a href="#shop">সব ডিল দেখুন →</a></div><div class="products" id="dealProducts"></div></section>
-<section class="section" id="featured" style="display:none"><div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>Arifa Shop-এর নির্বাচিত কালেকশন</p></div></div><div class="products" id="featuredProducts"></div></section>
-<section class="section" id="shop"><div class="section-head"><div><h2>সব পণ্য</h2><p>আমাদের কালেকশন থেকে পছন্দ করুন</p></div></div><div class="toolbar"><div class="filters" id="filters"></div><select id="sort"><option value="featured">সাজানো: জনপ্রিয়</option><option value="low">দাম: কম থেকে বেশি</option><option value="high">দাম: বেশি থেকে কম</option><option value="name">নাম অনুযায়ী</option></select></div><div class="products" id="products"></div></section>
+<section class="section" id="featured" style="display:none"><div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>Arifa Shop-এর নির্বাচিত কালেকশন</p></div><a href="#shop">সব দেখুন →</a></div><div class="products" id="featuredProducts"></div></section>
+<section class="section" id="newArrivals" style="display:none"><div class="section-head"><div><h2>নতুন এসেছে</h2><p>সর্বশেষ যোগ করা পণ্য</p></div><a href="#shop">সব পণ্য →</a></div><div class="products" id="newArrivalProducts"></div></section>
+<section class="section" id="shop"><div class="section-head"><div><h2>সব পণ্য</h2><p>আমাদের কালেকশন থেকে পছন্দ করুন</p></div><span class="product-count" id="productCount"></span></div><div class="toolbar"><div class="filters" id="filters"></div><select id="sort"><option value="featured">সাজানো: জনপ্রিয়</option><option value="low">দাম: কম থেকে বেশি</option><option value="high">দাম: বেশি থেকে কম</option><option value="name">নাম অনুযায়ী</option></select></div><div class="products" id="products"></div></section>
 <section class="benefits"><div class="benefit"><span>🚚</span><div><b>সহজ ডেলিভারি</b><small>সারা বাংলাদেশে</small></div></div><div class="benefit"><span>🔒</span><div><b>নিরাপদ অর্ডার</b><small>আপনার তথ্যের যত্ন</small></div></div><div class="benefit"><span>💬</span><div><b>কাস্টমার সাপোর্ট</b><small>প্রয়োজনে যোগাযোগ</small></div></div><div class="benefit"><span>💳</span><div><b>সহজ পেমেন্ট</b><small>ক্যাশ অন ডেলিভারি</small></div></div></section>
 </main>
 <footer><div class="container"><div class="footgrid" id="contact"><div><h3>ARIFA SHOP.</h3><p>ফ্যাশন, লাইফস্টাইল ও দৈনন্দিন প্রয়োজনের পণ্য কেনাকাটার একটি সহজ অনলাইন ঠিকানা। আমাদের কালেকশন নিয়মিত আপডেট হবে।</p></div><div><h3>কুইক লিংক</h3><a href="#shop">সব পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#" onclick="openCart();return false">আমার কার্ট</a></div><div><h3>যোগাযোগ</h3><p>অর্ডার ও পণ্যের তথ্যের জন্য অর্ডার বা পণ্যের তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন।</p><a class="admin-link" href="/admin.html">অ্যাডমিন লগইন</a></div></div><div class="copyright">© <span id="year"></span> Arifa Shop. সর্বস্বত্ব সংরক্ষিত।</div></div></footer>
@@ -142,7 +189,7 @@ function renderCats(){
  const all=[{name:"সব পণ্য"} ,...categories];
  const html=categories.map(c=>'<button class="sidecat '+(active===c.name?'active':'')+'" data-cat="'+esc(c.name)+'"><span>'+(categoryEmoji[c.name]||"🛍️")+'</span><b>'+esc(c.name)+'</b></button>').join("");
  document.getElementById("sideCategories").innerHTML=html;
- document.getElementById("categories").innerHTML=categories.map(c=>'<button class="cat '+(active===c.name?'active':'')+'" data-cat="'+esc(c.name)+'"><span class="emoji">'+(categoryEmoji[c.name]||"🛍️")+'</span><strong>'+esc(c.name)+'</strong></button>').join("");
+ document.getElementById("categoryGrid").innerHTML=categories.map(c=>'<button class="cat '+(active===c.name?'active':'')+'" data-cat="'+esc(c.name)+'"><span class="emoji">'+(categoryEmoji[c.name]||"🛍️")+'</span><strong>'+esc(c.name)+'</strong></button>').join("");
  document.getElementById("filters").innerHTML=all.slice(0,7).map(c=>'<button class="filter '+(c.name===active?'active':'')+'" data-cat="'+esc(c.name)+'">'+esc(c.name)+'</button>').join("");
 }
 function productCards(list){return list.map(p=>{const img=imageFor(p),discount=Number(p.compare_at_price)>Number(p.price);return '<article class="product" data-detail="'+p.id+'" role="button" tabindex="0"><div class="pimg">'+(discount?'<span class="tag">-'+Math.round((1-Number(p.price)/Number(p.compare_at_price))*100)+'% OFF</span>':(p.is_featured?'<span class="tag">FEATURED</span>':""))+(img?'<img src="'+esc(img)+'" alt="'+esc(p.name)+'" style="width:100%;height:100%;object-fit:cover">':'<span class="pemoji">'+(categoryEmoji[p.shop_categories?.name]||"🛍️")+'</span>')+'</div><div class="pbody"><small>'+esc(p.shop_categories?.name||"পণ্য")+'</small><h3>'+esc(p.name)+'</h3><span class="price">'+money(p.price)+'</span>'+(discount?'<span class="old">'+money(p.compare_at_price)+'</span>':"")+'<div class="pfoot"><small>পণ্য দেখুন</small><button class="add" data-detail="'+p.id+'">বিস্তারিত →</button></div></div></article>'}).join("")}
@@ -161,7 +208,7 @@ function renderProducts(){
  if(sort==="low")list.sort((a,b)=>Number(a.price)-Number(b.price));
  if(sort==="high")list.sort((a,b)=>Number(b.price)-Number(a.price));
  if(sort==="name")list.sort((a,b)=>a.name.localeCompare(b.name,"bn"));
- document.getElementById("products").innerHTML=list.length?productCards(list):'<div class="empty">এখনো কোনো পণ্য যোগ করা হয়নি। নতুন পণ্য শিগগিরই আসছে।</div>';
+ document.getElementById("productCount").textContent=list.length+"টি পণ্য";\n document.getElementById("products").innerHTML=list.length?productCards(list):'<div class="empty">এখনো কোনো পণ্য যোগ করা হয়নি। নতুন পণ্য শিগগিরই আসছে।</div>';
 }
 function selectedVariant(p,id){return (p.shop_product_variants||[]).find(v=>v.id===id&&v.is_active)}
 function itemPrice(x){const p=products.find(p=>p.id===x.id);return Number(selectedVariant(p,x.variant_id)?.price_override??p?.price??0)}
