@@ -196,6 +196,10 @@ function productCards(list){return list.map(p=>{const img=imageFor(p),discount=N
 function renderSpecialSections(){
  const deals=products.filter(p=>Number(p.compare_at_price)>Number(p.price));
  const featured=products.filter(p=>p.is_featured);
+ const arrivals=products.slice(0,8);
+ const arrivalSection=document.getElementById("newArrivals");
+ arrivalSection.style.display=arrivals.length?"block":"none";
+ document.getElementById("newArrivalProducts").innerHTML=productCards(arrivals);
  const dealSection=document.getElementById("deals"),featuredSection=document.getElementById("featured");
  dealSection.style.display=deals.length?"block":"none";featuredSection.style.display=featured.length?"block":"none";
  document.getElementById("dealProducts").innerHTML=productCards(deals.slice(0,8));
