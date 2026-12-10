@@ -39,6 +39,54 @@ footer{background:#171717;color:#f4f0e9;padding:58px 0 24px}.footgrid{grid-templ
 @media(max-width:900px){.container{width:calc(100% - 36px)}.category-grid{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(3,1fr);gap:24px 14px}.hero-box{min-height:470px}.benefit{padding:13px}}
 @media(max-width:620px){.container{width:calc(100% - 28px)}.topline{font-size:9px}.headrow{min-height:76px;gap:12px;padding:12px 0}.brand{font-size:23px}.iconbtn{padding:9px 10px;font-size:10px}.hero{padding:14px 0 30px}.hero-box{min-height:480px;padding:38px 25px;background-position:58% center}.hero h1{font-size:43px;letter-spacing:-1px}.hero p{font-size:14px;line-height:1.8}.primary{padding:14px 18px;font-size:10px}.section{padding:30px 0}.section-head h2{font-size:24px}.category-grid{grid-template-columns:repeat(3,1fr)}.cat{padding:17px 4px;border-bottom:1px solid var(--line)}.cat .emoji{font-size:22px}.cat strong{font-size:11px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:23px 12px}.pimg{aspect-ratio:4/5}.pbody{padding:10px 0 2px}.pbody h3{font-size:14px}.price{font-size:14px}.add{padding:7px 9px;font-size:9px}.toolbar{gap:10px}.filters{gap:4px}.filter{font-size:10px;margin-right:8px}.benefits{grid-template-columns:repeat(2,1fr);padding:15px 0 35px}.benefit{border-right:0;border-bottom:1px solid var(--line);padding:13px 7px}.benefit b{font-size:11px}.benefit small{font-size:10px}.footgrid{grid-template-columns:1fr;gap:22px}.formgrid,.detailgrid{grid-template-columns:1fr}.detailimg{max-height:340px}.modalbox{padding:17px}}
 
+
+/* BDShop-inspired commerce layout — Arifa Shop identity */
+:root{--green:#17633f;--lime:#f6c84b;--ink:#202b25;--paper:#f4f6f4;--line:#e3e8e4;--muted:#66736b}
+body{background:#f4f6f4;color:#202b25;font-family:'Hind Siliguri','DM Sans',sans-serif}
+.container{width:min(1360px,calc(100% - 34px))}
+.topline{background:#123e2b;color:#fff;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:.2px}
+.header{position:relative;background:#fff;box-shadow:0 2px 9px #18291d0c;border-bottom:1px solid #e7ece8}
+.headrow{height:82px;gap:25px}.brand{font:900 28px 'DM Sans';color:#17633f;letter-spacing:-1.8px}.brand span{color:#e49a28}
+.search input{height:48px;border:1px solid #cfd9d2;border-radius:5px;background:#f7faf8;padding-left:18px}.search input:focus{border-color:#17633f;box-shadow:0 0 0 3px #17633f12}
+.search button{background:#17633f;border-radius:4px;width:39px;height:38px}
+.iconbtn{border:1px solid #dce4de;border-radius:5px;padding:11px 14px;background:#fff}.cart-count{background:#f6c84b;color:#202b25}
+.mainnav{background:#fff;border-top:1px solid #f0f2f0;border-bottom:1px solid #e1e7e2}
+.mainnav .container{display:flex;align-items:center;gap:28px;min-height:44px;overflow:auto;white-space:nowrap}
+.mainnav a{font-size:13px;color:#2e3d34;text-decoration:none;font-weight:600}.mainnav a:first-child{color:#17633f}
+.home-layout{display:grid;grid-template-columns:245px minmax(0,1fr) 220px;gap:15px;padding:18px 0 10px;align-items:stretch}
+.sidecats{background:#fff;border:1px solid #e1e7e2;border-radius:6px;overflow:hidden}
+.sidecats h3{margin:0;padding:13px 16px;background:#17633f;color:#fff;font-size:16px}
+.sidecats-list{padding:5px 0}.sidecat{display:flex;align-items:center;gap:10px;width:100%;text-align:left;border:0;border-bottom:1px solid #f0f2f0;background:#fff;padding:10px 14px;color:#2f3d34;font-size:13px}.sidecat:hover,.sidecat.active{background:#f0f7f2;color:#17633f}
+.sidecat span{font-size:17px;width:23px;text-align:center}.sidecat b{font-weight:600}
+.hero{padding:0;margin:0}.hero-box{min-height:390px;height:100%;border-radius:6px;padding:42px 6%;background:linear-gradient(105deg,#10452f 0%,#1c6a45 60%,#79a77c 100%);position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-box:before{content:"";position:absolute;width:390px;height:390px;border-radius:50%;right:-40px;top:10px;background:#ffffff12;border:1px solid #ffffff20}
+.hero-box:after{content:"ARIFA";font:900 145px 'DM Sans';letter-spacing:-12px;position:absolute;right:8px;bottom:-35px;color:#ffffff12}
+.hero-copy{position:relative;z-index:2;max-width:570px}.eyebrow{color:#f8d46d;letter-spacing:1.5px;font:700 11px 'DM Sans'}
+.hero h1{font:700 clamp(34px,4vw,53px)/1.2 'Hind Siliguri';margin:13px 0;color:white;letter-spacing:0}
+.hero p{font-size:16px;color:#e5f1e9;line-height:1.8;max-width:410px}
+.primary{background:#f6c84b;color:#1d3025;border-radius:4px;padding:13px 23px;font-size:13px;font-weight:800;margin-top:10px}
+.hero-art{display:none}
+.promo-stack{display:grid;grid-template-rows:1fr 1fr;gap:12px}
+.promo-tile{border-radius:6px;padding:18px 15px;display:flex;flex-direction:column;justify-content:center;min-height:0;background:#fff;border:1px solid #e1e7e2}
+.promo-tile.dark{background:#f9edcf;border-color:#f1dfb0}.promo-tile.green{background:#e6f1e8;border-color:#d5e5d8}
+.promo-tile small{font:700 10px 'DM Sans';letter-spacing:1px;color:#657369}.promo-tile b{font-size:20px;line-height:1.25;margin:7px 0}.promo-tile a{font-size:12px;color:#17633f;font-weight:700;text-decoration:none}
+.section{padding:22px 0}.section-head{margin-bottom:14px;align-items:center}.section-head h2{font-size:23px;font-weight:700}.section-head p{font-size:13px}
+.category-grid{grid-template-columns:repeat(8,1fr);gap:10px}.cat{border:1px solid #e1e7e2;border-radius:6px;padding:13px 5px;background:#fff}.cat:hover,.cat.active{border-color:#17633f;box-shadow:0 4px 15px #17633f12;transform:translateY(-2px)}
+.cat .emoji{font-size:26px;filter:none}.cat strong{font-size:12px}
+.toolbar{margin:14px 0}.filter{border:1px solid #dce4de;border-radius:4px;background:#fff}.filter.active{background:#17633f;border-color:#17633f}
+.products{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.product{border:1px solid #e2e8e3;border-radius:6px;background:#fff;overflow:hidden}.product:hover{transform:translateY(-3px);box-shadow:0 8px 24px #172d1d12}
+.pimg{height:auto;aspect-ratio:1/1;background:#f5f7f5}.pimg .pemoji{font-size:70px;filter:none;opacity:.8}
+.tag{background:#e94b3c;color:#fff;border-radius:3px;top:9px;left:9px;font-size:10px}
+.pbody{padding:12px}.pbody small{font-size:11px;color:#758178}.pbody h3{font:600 14px/1.45 'Hind Siliguri';min-height:40px;margin:5px 0 8px}
+.price{font:800 17px 'DM Sans';color:#17633f}.old{font-size:12px}
+.pfoot{border-top:1px solid #eef1ee;padding-top:10px}.add{border-radius:4px;background:#17633f;font-size:12px;padding:8px 11px}.add:hover{background:#10452f}
+.benefits{gap:10px;padding:18px 0 26px}.benefit{border:1px solid #e1e7e2;border-radius:6px;background:#fff;padding:13px}.benefit span{font-size:23px}.benefit b{font-size:13px}.benefit small{font-size:11px}
+footer{background:#153b2a;color:#fff;padding:38px 0 18px}.footgrid h3{font:800 21px 'DM Sans'}.footgrid p,.footgrid a{color:#c5d6ca}.copyright{border-color:#ffffff25;color:#b2c6b8}
+.drawer{border-radius:6px}.modalbox{border-radius:7px}.checkout{background:#17633f;border-radius:4px}.field input,.field textarea,.field select{border-radius:4px}.choice button{border-radius:4px}.toast{border-radius:4px}
+@media(max-width:1050px){.home-layout{grid-template-columns:210px minmax(0,1fr)}.promo-stack{display:none}.category-grid{grid-template-columns:repeat(6,1fr)}}
+@media(max-width:760px){.container{width:calc(100% - 22px)}.headrow{height:auto;min-height:65px;gap:9px;padding:10px 0}.brand{font-size:23px}.search{order:3;flex-basis:100%}.head-actions{margin-left:auto}.iconbtn{padding:8px 10px;font-size:11px}.mainnav .container{gap:19px;min-height:39px}.mainnav a{font-size:12px}.home-layout{display:flex;flex-direction:column;gap:10px;padding-top:12px}.sidecats{order:2}.sidecats h3{padding:9px 12px;font-size:14px}.sidecats-list{display:grid;grid-template-columns:repeat(2,1fr);padding:0}.sidecat{padding:9px 10px;font-size:12px}.hero{order:1}.hero-box{min-height:300px;padding:28px 22px}.hero h1{font-size:35px}.hero p{font-size:14px;max-width:280px}.primary{padding:11px 16px}.category-grid{grid-template-columns:repeat(4,1fr);gap:7px}.cat{padding:10px 3px}.cat .emoji{font-size:22px}.cat strong{font-size:10px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.pimg{aspect-ratio:1/1}.pbody{padding:9px}.pbody h3{font-size:13px;min-height:36px}.price{font-size:15px}.add{font-size:10px;padding:7px 8px}.benefits{grid-template-columns:repeat(2,1fr);gap:7px}.benefit{padding:10px}.benefit b{font-size:11px}.benefit small{font-size:10px}.section{padding:17px 0}.section-head h2{font-size:20px}.footgrid{grid-template-columns:1fr;gap:18px}}
+
 </style>
 </head>
 <body>
@@ -48,13 +96,20 @@ footer{background:#171717;color:#f4f0e9;padding:58px 0 24px}.footgrid{grid-templ
 <div class="search"><input id="search" type="search" placeholder="আপনি কী খুঁজছেন?"><button id="searchBtn" aria-label="Search">⌕</button></div>
 <div class="head-actions"><button class="iconbtn" id="cartOpen">🛒 কার্ট <span class="cart-count" id="cartCount">0</span></button></div>
 </div></header>
+<nav class="mainnav"><div class="container"><a href="#">হোম</a><a href="#shop">সব পণ্য</a><a href="#deals">হট ডিল</a><a href="#featured">জনপ্রিয় পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#contact">যোগাযোগ</a></div></nav>
 <main class="container">
-<section class="hero"><div class="hero-box"><div class="hero-copy"><div class="eyebrow">THE ARIFA EDIT · NEW SEASON</div><h1>স্টাইলের নতুন<br>একটি ঠিকানা।</h1><p>প্রতিদিনের পছন্দ, বিশেষ মুহূর্তের সংগ্রহ—বেছে নিন আপনার নিজস্ব স্টাইল। Arifa Shop-এ আবিষ্কার করুন আপনার পরবর্তী প্রিয় জিনিসটি।</p><button class="primary" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Explore Collection&nbsp; →</button></div></div></section>
-<section class="section"><div class="section-head"><div><h2>ক্যাটাগরি অনুযায়ী কেনাকাটা</h2><p>আপনার প্রয়োজনীয় বিভাগটি বেছে নিন</p></div></div><div class="category-grid" id="categories"></div></section>
-<section class="section" id="shop"><div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>Arifa Shop-এর নির্বাচিত কালেকশন</p></div></div><div class="toolbar"><div class="filters" id="filters"></div><select id="sort"><option value="featured">সাজানো: জনপ্রিয়</option><option value="low">দাম: কম থেকে বেশি</option><option value="high">দাম: বেশি থেকে কম</option><option value="name">নাম অনুযায়ী</option></select></div><div class="products" id="products"></div></section>
+<section class="home-layout">
+<aside class="sidecats"><h3>☰ সব ক্যাটাগরি</h3><div class="sidecats-list" id="sideCategories"></div></aside>
+<div class="hero"><div class="hero-box"><div class="hero-copy"><div class="eyebrow">ARIFA SHOP · ONLINE COLLECTION</div><h1>আপনার পছন্দের<br>সবকিছু এক জায়গায়</h1><p>দৈনন্দিন প্রয়োজন থেকে বিশেষ উপহার—পছন্দের পণ্য খুঁজে নিন সহজেই। অর্ডার করুন ঘরে বসেই।</p><button class="primary" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">এখনই কেনাকাটা করুন →</button></div></div></div>
+<div class="promo-stack"><div class="promo-tile dark"><small>SMART SHOPPING</small><b>পছন্দের পণ্য<br>এক ক্লিকেই</b><a href="#shop">সব পণ্য দেখুন →</a></div><div class="promo-tile green"><small>ARIFA SHOP</small><b>সহজ অর্ডার<br>ঘরে বসে কেনাকাটা</b><a href="#categories">ক্যাটাগরি দেখুন →</a></div></div>
+</section>
+<section class="section" id="categories"><div class="section-head"><div><h2>ক্যাটাগরি অনুযায়ী কেনাকাটা</h2><p>আপনার প্রয়োজনীয় বিভাগটি বেছে নিন</p></div></div><div class="category-grid" id="categories"></div></section>
+<section class="section" id="deals" style="display:none"><div class="section-head"><div><h2>🔥 আজকের সেরা ডিল</h2><p>ডিসকাউন্টে পাওয়া যাচ্ছে</p></div><a href="#shop">সব ডিল দেখুন →</a></div><div class="products" id="dealProducts"></div></section>
+<section class="section" id="featured" style="display:none"><div class="section-head"><div><h2>জনপ্রিয় পণ্য</h2><p>Arifa Shop-এর নির্বাচিত কালেকশন</p></div></div><div class="products" id="featuredProducts"></div></section>
+<section class="section" id="shop"><div class="section-head"><div><h2>সব পণ্য</h2><p>আমাদের কালেকশন থেকে পছন্দ করুন</p></div></div><div class="toolbar"><div class="filters" id="filters"></div><select id="sort"><option value="featured">সাজানো: জনপ্রিয়</option><option value="low">দাম: কম থেকে বেশি</option><option value="high">দাম: বেশি থেকে কম</option><option value="name">নাম অনুযায়ী</option></select></div><div class="products" id="products"></div></section>
 <section class="benefits"><div class="benefit"><span>🚚</span><div><b>সহজ ডেলিভারি</b><small>সারা বাংলাদেশে</small></div></div><div class="benefit"><span>🔒</span><div><b>নিরাপদ অর্ডার</b><small>আপনার তথ্যের যত্ন</small></div></div><div class="benefit"><span>💬</span><div><b>কাস্টমার সাপোর্ট</b><small>প্রয়োজনে যোগাযোগ</small></div></div><div class="benefit"><span>💳</span><div><b>সহজ পেমেন্ট</b><small>ক্যাশ অন ডেলিভারি</small></div></div></section>
 </main>
-<footer><div class="container"><div class="footgrid"><div><h3>ARIFA SHOP.</h3><p>ফ্যাশন, লাইফস্টাইল ও দৈনন্দিন প্রয়োজনের পণ্য কেনাকাটার একটি সহজ অনলাইন ঠিকানা। আমাদের কালেকশন নিয়মিত আপডেট হবে।</p></div><div><h3>কুইক লিংক</h3><a href="#shop">সব পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#" onclick="openCart();return false">আমার কার্ট</a></div><div><h3>যোগাযোগ</h3><p>অর্ডার ও পণ্যের তথ্যের জন্য অর্ডার বা পণ্যের তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন।</p><a class="admin-link" href="/admin.html">অ্যাডমিন লগইন</a></div></div><div class="copyright">© <span id="year"></span> Arifa Shop. সর্বস্বত্ব সংরক্ষিত।</div></div></footer>
+<footer><div class="container"><div class="footgrid" id="contact"><div><h3>ARIFA SHOP.</h3><p>ফ্যাশন, লাইফস্টাইল ও দৈনন্দিন প্রয়োজনের পণ্য কেনাকাটার একটি সহজ অনলাইন ঠিকানা। আমাদের কালেকশন নিয়মিত আপডেট হবে।</p></div><div><h3>কুইক লিংক</h3><a href="#shop">সব পণ্য</a><a href="#categories">ক্যাটাগরি</a><a href="#" onclick="openCart();return false">আমার কার্ট</a></div><div><h3>যোগাযোগ</h3><p>অর্ডার ও পণ্যের তথ্যের জন্য অর্ডার বা পণ্যের তথ্যের জন্য আমাদের সাথে যোগাযোগ করুন।</p><a class="admin-link" href="/admin.html">অ্যাডমিন লগইন</a></div></div><div class="copyright">© <span id="year"></span> Arifa Shop. সর্বস্বত্ব সংরক্ষিত।</div></div></footer>
 <div class="overlay" id="cartOverlay"><aside class="drawer"><div class="drawerhead"><h2>আপনার কার্ট</h2><button class="close" id="cartClose">×</button></div><div id="cartItems"></div><div class="total"><span>সর্বমোট</span><span id="cartTotal">৳০</span></div><button class="checkout" id="checkoutBtn">অর্ডার সম্পন্ন করুন</button><p class="note">অর্ডার নিশ্চিত করার আগে আপনার পণ্যের পরিমাণ ও তথ্য যাচাই করুন।</p></aside></div>
 <div class="modal" id="productModal"><div class="modalbox"><div class="drawerhead"><h2 id="detailTitle">পণ্যের বিবরণ</h2><button class="close" data-close="productModal">×</button></div><div id="detailContent"></div></div></div>
 <div class="modal" id="checkoutModal"><div class="modalbox"><div class="drawerhead"><h2>অর্ডারের তথ্য</h2><button class="close" data-close="checkoutModal">×</button></div><form id="orderForm"><div class="formgrid"><div class="field full"><label>আপনার নাম *</label><input name="name" required placeholder="সম্পূর্ণ নাম"></div><div class="field"><label>মোবাইল নম্বর *</label><input name="phone" required inputmode="tel" placeholder="01XXXXXXXXX"></div><div class="field"><label>জেলা *</label><input name="district" required placeholder="আপনার জেলা"></div><div class="field"><label>এলাকা / উপজেলা</label><input name="area" placeholder="গ্রাম বা উপজেলা"></div><div class="field full"><label>সম্পূর্ণ ঠিকানা *</label><textarea name="address" required placeholder="বাড়ি/রোড, গ্রাম বা মহল্লা"></textarea></div><div class="field full"><label>পেমেন্ট পদ্ধতি</label><select name="payment"><option>ক্যাশ অন ডেলিভারি</option></select></div><div class="field full"><label>অতিরিক্ত নির্দেশনা (ঐচ্ছিক)</label><textarea name="notes" placeholder="কোনো বিশেষ নির্দেশনা থাকলে লিখুন"></textarea></div></div><p class="note">অর্ডারটি নিরাপদভাবে Arifa Shop-এর অর্ডার ডেটাবেসে জমা হবে। বর্তমানে ক্যাশ অন ডেলিভারি চালু আছে।</p><button class="checkout" type="submit">অর্ডার রিকোয়েস্ট তৈরি করুন</button></form><div id="orderResult"></div></div></div>
@@ -79,14 +134,25 @@ async function loadStore(){
  ]);
  if(cr.error||pr.error){document.getElementById("products").innerHTML='<div class="empty">পণ্য লোড করা যাচ্ছে না। কিছুক্ষণ পরে আবার চেষ্টা করুন।</div>';return}
  categories=cr.data||[];products=pr.data||[];storeSettings={...storeSettings,...(sr.data||{})};
- renderCats();renderProducts();renderCart();
+ renderCats();renderProducts();renderSpecialSections();renderCart();
  const contact=storeSettings.support_phone?'<a href="tel:'+esc(storeSettings.support_phone)+'">'+esc(storeSettings.support_phone)+'</a>':"";
  if(contact){const box=document.querySelector(".footgrid>div:nth-child(3) p");if(box){const wa=storeSettings.whatsapp_number?'<a target="_blank" rel="noopener" href="https://wa.me/'+String(storeSettings.whatsapp_number).replace(/[^0-9]/g,"")+'">WhatsApp</a>':"";box.innerHTML="কাস্টমার সাপোর্ট: "+contact+(wa?" · "+wa:"")}}
 }
 function renderCats(){
  const all=[{name:"সব পণ্য"} ,...categories];
+ const html=categories.map(c=>'<button class="sidecat '+(active===c.name?'active':'')+'" data-cat="'+esc(c.name)+'"><span>'+(categoryEmoji[c.name]||"🛍️")+'</span><b>'+esc(c.name)+'</b></button>').join("");
+ document.getElementById("sideCategories").innerHTML=html;
  document.getElementById("categories").innerHTML=categories.map(c=>'<button class="cat '+(active===c.name?'active':'')+'" data-cat="'+esc(c.name)+'"><span class="emoji">'+(categoryEmoji[c.name]||"🛍️")+'</span><strong>'+esc(c.name)+'</strong></button>').join("");
  document.getElementById("filters").innerHTML=all.slice(0,7).map(c=>'<button class="filter '+(c.name===active?'active':'')+'" data-cat="'+esc(c.name)+'">'+esc(c.name)+'</button>').join("");
+}
+function productCards(list){return list.map(p=>{const img=imageFor(p),discount=Number(p.compare_at_price)>Number(p.price);return '<article class="product" data-detail="'+p.id+'" role="button" tabindex="0"><div class="pimg">'+(discount?'<span class="tag">-'+Math.round((1-Number(p.price)/Number(p.compare_at_price))*100)+'% OFF</span>':(p.is_featured?'<span class="tag">FEATURED</span>':""))+(img?'<img src="'+esc(img)+'" alt="'+esc(p.name)+'" style="width:100%;height:100%;object-fit:cover">':'<span class="pemoji">'+(categoryEmoji[p.shop_categories?.name]||"🛍️")+'</span>')+'</div><div class="pbody"><small>'+esc(p.shop_categories?.name||"পণ্য")+'</small><h3>'+esc(p.name)+'</h3><span class="price">'+money(p.price)+'</span>'+(discount?'<span class="old">'+money(p.compare_at_price)+'</span>':"")+'<div class="pfoot"><small>পণ্য দেখুন</small><button class="add" data-detail="'+p.id+'">বিস্তারিত →</button></div></div></article>'}).join("")}
+function renderSpecialSections(){
+ const deals=products.filter(p=>Number(p.compare_at_price)>Number(p.price));
+ const featured=products.filter(p=>p.is_featured);
+ const dealSection=document.getElementById("deals"),featuredSection=document.getElementById("featured");
+ dealSection.style.display=deals.length?"block":"none";featuredSection.style.display=featured.length?"block":"none";
+ document.getElementById("dealProducts").innerHTML=productCards(deals.slice(0,8));
+ document.getElementById("featuredProducts").innerHTML=productCards(featured.slice(0,8));
 }
 function renderProducts(){
  const q=document.getElementById("search").value.trim().toLowerCase();
@@ -95,7 +161,7 @@ function renderProducts(){
  if(sort==="low")list.sort((a,b)=>Number(a.price)-Number(b.price));
  if(sort==="high")list.sort((a,b)=>Number(b.price)-Number(a.price));
  if(sort==="name")list.sort((a,b)=>a.name.localeCompare(b.name,"bn"));
- document.getElementById("products").innerHTML=list.length?list.map(p=>{const img=imageFor(p);return '<article class="product" data-detail="'+p.id+'" role="button" tabindex="0"><div class="pimg">'+(p.is_featured?'<span class="tag">বিশেষ</span>':"")+(img?'<img src="'+esc(img)+'" alt="'+esc(p.name)+'" style="width:100%;height:100%;object-fit:cover">':'<span class="pemoji">'+(categoryEmoji[p.shop_categories?.name]||"🛍️")+'</span>')+'</div><div class="pbody"><small>'+esc(p.shop_categories?.name||"পণ্য")+'</small><h3>'+esc(p.name)+'</h3><span class="price">'+money(p.price)+'</span>'+(p.compare_at_price?'<span class="old">'+money(p.compare_at_price)+'</span>':"")+'<div class="pfoot"><small>বিস্তারিত দেখুন</small><button class="add" data-detail="'+p.id+'">বিস্তারিত →</button></div></div></article>'}).join(""):'<div class="empty">এখনো কোনো পণ্য যোগ করা হয়নি। নতুন পণ্য শিগগিরই আসছে।</div>';
+ document.getElementById("products").innerHTML=list.length?productCards(list):'<div class="empty">এখনো কোনো পণ্য যোগ করা হয়নি। নতুন পণ্য শিগগিরই আসছে।</div>';
 }
 function selectedVariant(p,id){return (p.shop_product_variants||[]).find(v=>v.id===id&&v.is_active)}
 function itemPrice(x){const p=products.find(p=>p.id===x.id);return Number(selectedVariant(p,x.variant_id)?.price_override??p?.price??0)}
